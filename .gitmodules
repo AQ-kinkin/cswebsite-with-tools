@@ -1,0 +1,3 @@
+[submodule "ovh"]
+	path = ovh
+	url = git@github.com:AQ-kinkin/SiteCS.git
